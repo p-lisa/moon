@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+*.uf2
+*.elf
+.env
+.env.*
